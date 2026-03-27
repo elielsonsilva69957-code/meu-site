@@ -1,0 +1,58 @@
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+.container {
+  margin-top: 100px;
+  animation: fadeIn 1.5s ease;
+}
+
+.foto {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px #ff00cc, 0 0 40px #3333ff;
+  animation: float 3s infinite ease-in-out;
+}
+
+.descricao {
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+button {
+  background: linear-gradient(45deg, #ff00cc, #3333ff);
+  border: none;
+  padding: 15px 25px;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* animação entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* animação flutuar */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
